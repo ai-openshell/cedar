@@ -11,7 +11,7 @@ serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 smol_str = { version = "0.3", features = ["serde"] }
 miette = { version = "7.6.0", features = ["fancy"] }
-walkdir = "2.4"
+walkdir = "3.0"
 
 [features]
 default = ["ipaddr", "decimal"]
@@ -21,9 +21,9 @@ integration-testing = []
 entity-manifest = ["cedar-policy/entity-manifest"]
 
 [dev-dependencies]
-rstest = "0.27.0"
+rstest = "0.29.1"
 cedar-policy-cli = { path = "../cedar-policy-cli"}
-escargot = "0.5.15"
+escargot = "1.0.1"
 tempfile = "3"
 
 [lints]
